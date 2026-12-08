@@ -24,7 +24,7 @@ export const site: SiteConfig = {
     images: [
       { src: "/images/post-5.jpg", alt: "A freshly groomed white fluffy dog wearing a red bandana at Doggy & Doggy", width: 1440, height: 1440 },
       { src: "/images/post-12.jpg", alt: "A freshly groomed beagle with an orange bandana beside a Christmas tree at Doggy & Doggy", width: 3024, height: 3991 },
-      { src: "/images/post-3.jpg", alt: "Two freshly groomed small white dogs on a festive bench at Doggy & Doggy", width: 720, height: 1280 },
+      { src: "/images/post-2.jpg", alt: "Two fluffy dogs in red sweaters sitting on a festive bed at Doggy & Doggy", width: 720, height: 1280 },
     ],
     secondaryCta: { label: "See the work", href: "#gallery" },
   },
@@ -70,7 +70,7 @@ export const site: SiteConfig = {
     items: [
       { src: "/images/post-5.jpg", width: 1440, height: 1440, alt: "A freshly groomed white fluffy dog wearing a red bandana at Doggy & Doggy", caption: "A fluffy white groom", href: "https://www.instagram.com/p/DggjCcSDh6x/" },
       { src: "/images/post-12.jpg", width: 3024, height: 3991, alt: "A freshly groomed beagle with an orange bandana beside a Christmas tree at Doggy & Doggy", caption: "A beagle groom", href: "https://www.instagram.com/p/DgHZzmIpTS8/" },
-      { src: "/images/post-3.jpg", width: 720, height: 1280, alt: "Two freshly groomed small white dogs on a festive bench at Doggy & Doggy", caption: "Two little grooms", href: "https://www.instagram.com/p/DggnTP7O0F8/" },
+      { src: "/images/post-17.jpg", width: 1440, height: 1913, alt: "A small black dog with a red bandana in the festive salon at Doggy & Doggy", caption: "A festive groom", href: "https://www.instagram.com/p/DgCbpzzpcCw/" },
       { src: "/images/post-2.jpg", width: 720, height: 1280, alt: "Two fluffy dogs in red sweaters sitting on a festive bed at Doggy & Doggy", caption: "Festive pups", href: "https://www.instagram.com/p/Dggn73_u5Ia/" },
       { src: "/images/post-16.jpg", width: 1440, height: 1914, alt: "A small black dog with a red bandana beside a decorated Christmas tree at Doggy & Doggy", caption: "A holiday groom", href: "https://www.instagram.com/p/DgCbpzzpcCw/" },
       { src: "/images/post-4.jpg", width: 1440, height: 1440, alt: "A white dog on a red bench in front of a lit Christmas tree at Doggy & Doggy", caption: "Christmas at the salon", href: "https://www.instagram.com/p/DggjCcSDh6x/" },
@@ -83,7 +83,7 @@ export const site: SiteConfig = {
 
   instagram: {
     handle: "groom_doggydoggy",
-    embeds: ["https://www.instagram.com/p/DggjCcSDh6x/", "https://www.instagram.com/p/DgHZzmIpTS8/", "https://www.instagram.com/p/DggnTP7O0F8/"],
+    embeds: ["https://www.instagram.com/p/DggjCcSDh6x/", "https://www.instagram.com/p/DgHZzmIpTS8/", "https://www.instagram.com/p/Dggn73_u5Ia/"],
   },
 
   order: {
